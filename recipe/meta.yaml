@@ -3,7 +3,7 @@
 
 package:
   name: r-editdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d468192c88f7feb8d166d9d2bb0b0fdf5201dfbe662d54a009477e62c445119c
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
